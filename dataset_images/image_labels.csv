@@ -1,0 +1,84 @@
+S.No.,Name,DOB,Gender,Head Circumference,Chest Girth,Arm Length,Leg Length,Total Body Length,Weight,Gestational Age,Nutrition_Class
+1,Baby - 1,11/7/2025,F,28cm,30cm,16cm,20cm,46cm,1900,37 Weeks,Moderate
+2,Baby - 2,21/06/2025,F,26cm,28cm,19cm,20cm,46cm,2200,37 Weeks,Moderate
+3,Baby - 3,8/7/2025,M,26cm,28cm,15cm,17cm,38cm,1400,30 Weeks,Severe
+4,Baby - 4,11/7/2025,M,31cm,33cm,20cm,22cm,49cm,3100,39 Weeks,Normal
+5,Baby - 5,10/7/2025,M,33cm,33cm,18cm,19cm,47cm,3600,41 Weeks,Normal
+6,Baby - 6,10/7/2025,M,30cm,32cm,18cm,20cm,42cm,2500,36 Weeks,Mild
+7,Baby - 7,7/7/2025,M,27cm,29cm,17cm,19cm,41cm,1550,32 Weeks,Moderate
+8,Baby - 8,1/7/2025,M,26cm,28cm,17cm,20cm,40cm,1670,32 Weeks,Moderate
+9,Baby - 9,9/7/2025,M,29cm,30cm,19cm,20cm,42cm,2590,38 Weeks,Mild
+10,Baby - 10,21/06/2025,M,28cm,30cm,19cm,23cm,48cm,1670,32 Weeks,Moderate
+11,Baby - 11,9/7/2025,M,32cm,34cm,20cm,21cm,48cm,2760,38 Weeks,Mild
+12,Baby - 12,6/7/2025,M,32cm,34cm,19cm,21cm,50cm,3900,38 Weeks,Normal
+13,Baby - 13,9/7/2025,F,32cm,32cm,17cm,19cm,48cm,2900,38 Weeks,Mild
+14,Baby - 14,26/06/2025,F,32cm,32cm,16cm,18cm,50cm,1800,40 Weeks,Moderate
+15,Baby - 15,27/06/2025,M,33cm,34cm,18cm,20cm,48cm,1100,,Severe
+16,Baby - 16,15/07/2025,M,28cm,29cm,19cm,20cm,49cm,2370,,Moderate
+17,Baby - 17,12/7/2025,M,28cm,30cm,18cm,20cm,47cm,2135,,Moderate
+18,Baby - 18,13/07/2025,M,26cm,26cm,15cm,17cm,49cm,3000,38 Weeks,Normal
+19,Baby - 19,15/07/2025,M,29cm,27cm,20cm,22cm,49cm,3350,43 Weeks,Normal
+20,Baby - 20,14/07/2025,M,30cm,32cm,19cm,21cm,48cm,2700,40 Weeks,Mild
+21,Baby - 21,16/07/2025,M,30cm,30cm,18cm,20cm,39cm,1380,30 Weeks,Severe
+22,Baby - 22,16/07/2025,M,32cm,32cm,19cm,21cm,39cm,1380,30 Weeks,Severe
+23,Baby - 23,16/07/2025,M,30cm,30cm,18cm,20cm,39cm,1400,30 Weeks,Severe
+24,Baby - 24,16/07/2025,F,26cm,28cm,14cm,16cm,44cm,1450,33 Weeks,Severe
+25,Baby - 25,16/07/2025,M,30cm,30cm,16cm,18cm,48cm,2300,36 Weeks,Moderate
+26,Baby - 26,16/07/2025,M,24cm,26cm,15cm,17cm,38cm,1370,32 Weeks,Severe
+27,Baby - 27,16/07/2025,F,28cm,30cm,16cm,18cm,39cm,1370,,Severe
+28,Baby - 28,18/07/2025,M,32cm,32cm,16cm,18cm,49cm,1840,38 Weeks,Moderate
+29,Baby - 29,18/07/2025,M,30cm,30cm,15cm,16cm,45cm,1200,38 Weeks,Severe
+30,Baby - 30,19/07/2025,M,30cm,32cm,16cm,18cm,49cm,1750,33 Weeks,Moderate
+31,Baby - 31,19/07/2025,M,28cm,30cm,15cm,17cm,48cm,1300,33 Weeks,Severe
+32,Baby - 32,19/07/2025,M,28cm,30cm,15cm,16cm,46cm,1600,35 Weeks,Moderate
+33,Baby - 33,19/07/2025,M,29cm,31cm,16cm,17cm,47cm,1180,35 Weeks,Severe
+34,Baby - 34,21/07/2025,M,32cm,34cm,16cm,18cm,48cm,2700,39 Weeks,Mild
+35,Baby - 35,21/07/2025,M,32cm,32cm,17cm,19cm,48cm,2390,38 Weeks,Moderate
+36,Baby - 36,21/07/2025,F,30cm,30cm,15cm,17cm,44cm,1550,35 Weeks,Moderate
+37,Baby - 37,22/07/2025,F,32cm,32cm,17cm,18cm,46cm,2750,40 Weeks,Mild
+38,Baby - 38,25/07/2025,F,32cm,32cm,17cm,19cm,47cm,3100,39 Weeks,Normal
+39,Baby - 39,25/07/2025,M,30cm,32cm,15cm,16cm,46cm,3000,39 Weeks,Normal
+40,Baby - 40,25/07/2025,F,32cm,32cm,14cm,17cm,45cm,3170,41 Weeks,Normal
+41,Baby - 41,25/07/2025,M,32cm,32cm,15cm,17cm,47cm,3370,36 Weeks,Normal
+42,Baby - 42,24/07/2025,F,30cm,32cm,16cm,18cm,44cm,2545,39 Weeks,Mild
+43,Baby - 43,24/07/2025,M,33cm,33cm,17cm,19cm,50cm,3110,40 Weeks,Normal
+44,Baby - 44,24/07/2025,M,30cm,32cm,16cm,17cm,49cm,1450,32 Weeks,Severe
+45,Baby - 45,24/07/2025,M,28cm,30cm,14cm,16cm,46cm,2385,35 Weeks,Moderate
+46,Baby - 46,23/07/2025,M,32cm,32cm,15cm,17cm,50cm,2730,39 Weeks,Mild
+47,Baby - 47,23/07/2025,F,32cm,32cm,14cm,16cm,48cm,2550,36 Weeks,Mild
+48,Baby - 48,23/07/2025,F,32cm,32cm,17cm,18cm,50cm,2890,37 Weeks,Mild
+49,Baby - 49,25/07/2025,M,28cm,30cm,14cm,15cm,45cm,1895,40 Weeks,Moderate
+50,Baby - 50,25/07/2025,M,34cm,34cm,15cm,17cm,50cm,2570,37 Weeks,Mild
+51,Baby - 51,26/07/2025,F,32cm,32cm,16cm,17cm,48cm,2650,38 Weeks,Mild
+52,Baby - 52,25/07/2025,M,32cm,34cm,17cm,19cm,50cm,2770,38 Weeks,Mild
+53,Baby - 53,26/07/2025,F,32cm,32cm,15cm,16cm,48cm,2510,35 Weeks,Mild
+54,Baby - 54,16/07/2025,F,32cm,,20cm,22cm,48cm,2810,,Mild
+55,Baby - 55,16/07/2025,M,32cm,,20cm,22cm,43cm,2850,,Mild
+56,Baby - 56,17/07/2025,M,35cm,,20cm,22cm,46cm,2950,,Mild
+57,Baby - 57,16/07/2025,M,32cm,,17cm,22cm,48cm,2730,,Mild
+58,Baby - 58,16/07/2025,F,32cm,,18cm,22cm,46cm,2510,,Mild
+59,Baby - 59,14/07/2025,M,32cm,,17cm,21cm,45cm,3120,,Normal
+60,Baby - 60,18/07/2025,M,32cm,,20cm,22cm,43cm,2700,,Mild
+61,Baby - 61,7/7/2025,F,28cm,,18cm,20cm,41cm,1470,32 Weeks,Severe
+62,Baby - 62,15/06/2025,F,32cm,,20cm,23cm,50cm,3800,36 Weeks,Normal
+63,Baby - 63,12/7/2025,F,32 cm,,20cm,19cm,45cm,1600,36 Weeks,Moderate
+64,Baby - 64,17/07/2025,F,33cm,,17cm,20cm,50cm,2560,,Mild
+65,Baby - 65,16/07/2025,F,32cm,,17cm,25cm,45cm,2780,,Mild
+66,Baby - 66,16/07/2025,M,33cm,,20cm,22cm,38cm,2690,,Mild
+67,Baby - 67,17/07/2025,M,35cm,,19cm,25cm,38cm,3050,,Normal
+68,Baby - 68,15/07/2025,M,34cm,,17cm,23cm,40cm,2670,,Mild
+69,Baby - 69,16/07/2025,F,33cm,,17cm,22cm,38cm,3150,,Normal
+70,Baby - 70,16/07/2025,F,34cm,,18cm,22cm,48cm,2510,,Mild
+71,Baby - 71,16/07/2025,M,33cm,,20cm,25cm,45cm,3090,,Normal
+72,Baby - 72,6/7/2025,M,30cm,,18cm,19cm,45cm,1830,32 Weeks,Moderate
+73,Baby - 73,6/7/2025,M,29cm,,17cm,20cm,42cm,1460,32 Weeks,Severe
+74,Baby - 74,17/07/2025,M,35cm,,18cm,21cm,44cm,2890,,Mild
+75,Baby - 75,12/7/2025,F,34cm,,18cm,22cm,45cm,2710,,Mild
+76,Baby - 76,16/07/2025,F,34cm,,18cm,22cm,48cm,2790,,Mild
+77,Baby - 77,16/07/2025,F,34cm,,20cm,21cm,48cm,2730,,Mild
+78,Baby - 78,14/07/2025,M,34cm,,18cm,21cm,45cm,2770,,Mild
+79,Baby - 79,12/7/2025,M,34cm,,19cm,22cm,45cm,2890,,Mild
+80,Baby - 80,12/7/2025,F,35cm,,19cm,22cm,48cm,4130,,Normal
+81,Baby - 81,12/7/2025,M,34cm,,19cm,21cm,48cm,3160,,Normal
+82,Baby - 82,12/7/2025,M,34cm,,19cm,22cm,48cm,3260,,Normal
+83,Baby - 83,12/7/2055,M,34cm,,20cm,22cm,43cm,2620,,Mild

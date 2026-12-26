@@ -1,0 +1,84 @@
+﻿S.No.,Name,DOB,Gender,Head Circumference,Chest Girth,Arm Length,Leg Length,Total Body Length,Weight,Gestational Age
+1,Baby - 1,11/7/2025,F,28cm,30cm,16cm,20cm,46cm,1900gm,37 Weeks
+2,Baby - 2,21/06/2025,F,26cm,28cm,19cm,20cm,46cm,2200gm,37 Weeks
+3,Baby - 3,8/7/2025,M,26cm,28cm,15cm,17cm,38cm,1400gm,30 Weeks
+4,Baby - 4,11/7/2025,M,31cm,33cm,20cm,22cm,49cm,3100gm,39 Weeks
+5,Baby - 5,10/7/2025,M,33cm,33cm,18cm,19cm,47cm,3600gm,41 Weeks
+6,Baby - 6,10/7/2025,M,30cm,32cm,18cm,20cm,42cm,2500gm,36 Weeks
+7,Baby - 7,7/7/2025,M,27cm,29cm,17cm,19cm,41cm,1550gm,32 Weeks
+8,Baby - 8,1/7/2025,M,26cm,28cm,17cm,20cm,40cm,1670gm,32 Weeks
+9,Baby - 9,9/7/2025,M,29cm,30cm,19cm,20cm,42cm,2590gm,38 Weeks
+10,Baby - 10,21/06/2025,M,28cm,30cm,19cm,23cm,48cm,1670gm,32 Weeks
+11,Baby - 11,9/7/2025,M,32cm,34cm,20cm,21cm,48cm,2760gm,38 Weeks
+12,Baby - 12,6/7/2025,M,32cm,34cm,19cm,21cm,50cm,3900gm,38 Weeks
+13,Baby - 13,9/7/2025,F,32cm,32cm,17cm,19cm,48cm,2900gm,38 Weeks
+14,Baby - 14,26/06/2025,F,32cm,32cm,16cm,18cm,50cm,1800gm,40 Weeks
+15,Baby - 15,27/06/2025,M,33cm,34cm,18cm,20cm,48cm,1100gm,NA
+16,Baby - 16,15/07/2025,M,28cm,29cm,19cm,20cm,49cm,2370gm,NA
+17,Baby - 17,12/7/2025,M,28cm,30cm,18cm,20cm,47cm,2135gm,NA
+18,Baby - 18,13/07/2025,M,26cm,26cm,15cm,17cm,49cm,3000gm,38 Weeks
+19,Baby - 19,15/07/2025,M,29cm,27cm,20cm,22cm,49cm,3350gm,43 Weeks
+20,Baby - 20,14/07/2025,M,30cm,32cm,19cm,21cm,48cm,2700gm,40 Weeks
+21,Baby - 21,16/07/2025,M,30cm,30cm,18cm,20cm,39cm,1380gm,30 Weeks
+22,Baby - 22,16/07/2025,M,32cm,32cm,19cm,21cm,39cm,1380gm,30 Weeks
+23,Baby - 23,16/07/2025,M,30cm,30cm,18cm,20cm,39cm,1400gm,30 Weeks
+24,Baby - 24,16/07/2025,F,26cm,28cm,14cm,16cm,44cm,1450gm,33 Weeks
+25,Baby - 25,16/07/2025,M,30cm,30cm,16cm,18cm,48cm,2300gm,36 Weeks
+26,Baby - 26,16/07/2025,M,24cm,26cm,15cm,17cm,38cm,1370gm,32 Weeks
+27,Baby - 27,16/07/2025,F,28cm,30cm,16cm,18cm,39cm,1370gm,NA
+28,Baby - 28,18/07/2025,M,32cm,32cm,16cm,18cm,49cm,1840gm,38 Weeks
+29,Baby - 29,18/07/2025,M,30cm,30cm,15cm,16cm,45cm,1200gm,38 Weeks
+30,Baby - 30,19/07/2025,M,30cm,32cm,16cm,18cm,49cm,1750gm,33 Weeks
+31,Baby - 31,19/07/2025,M,28cm,30cm,15cm,17cm,48cm,1300gm,33 Weeks
+32,Baby - 32,19/07/2025,M,28cm,30cm,15cm,16cm,46cm,1600gm,35 Weeks
+33,Baby - 33,19/07/2025,M,29cm,31cm,16cm,17cm,47cm,1180gm,35 Weeks
+34,Baby - 34,21/07/2025,M,32cm,34cm,16cm,18cm,48cm,2700gm,39 Weeks
+35,Baby - 35,21/07/2025,M,32cm,32cm,17cm,19cm,48cm,2390gm,38 Weeks
+36,Baby - 36,21/07/2025,F,30cm,30cm,15cm,17cm,44cm,1550gm,35 Weeks
+37,Baby - 37,22/07/2025,F,32cm,32cm,17cm,18cm,46cm,2750gm,40 Weeks
+38,Baby - 38,25/07/2025,F,32cm,32cm,17cm,19cm,47cm,3100gm,39 Weeks
+39,Baby - 39,25/07/2025,M,30cm,32cm,15cm,16cm,46cm,3000gm,39 Weeks
+40,Baby - 40,25/07/2025,F,32cm,32cm,14cm,17cm,45cm,3170gm,41 Weeks
+41,Baby - 41,25/07/2025,M,32cm,32cm,15cm,17cm,47cm,3370gm,36 Weeks
+42,Baby - 42,24/07/2025,F,30cm,32cm,16cm,18cm,44cm,2545gm,39 Weeks
+43,Baby - 43,24/07/2025,M,33cm,33cm,17cm,19cm,50cm,3110gm,40 Weeks
+44,Baby - 44,24/07/2025,M,30cm,32cm,16cm,17cm,49cm,1450gm,32 Weeks
+45,Baby - 45,24/07/2025,M,28cm,30cm,14cm,16cm,46cm,2385gm,35 Weeks
+46,Baby - 46,23/07/2025,M,32cm,32cm,15cm,17cm,50cm,2730gm,39 Weeks
+47,Baby - 47,23/07/2025,F,32cm,32cm,14cm,16cm,48cm,2550gm,36 Weeks
+48,Baby - 48,23/07/2025,F,32cm,32cm,17cm,18cm,50cm,2890gm,37 Weeks
+49,Baby - 49,25/07/2025,M,28cm,30cm,14cm,15cm,45cm,1895gm,40 Weeks
+50,Baby - 50,25/07/2025,M,34cm,34cm,15cm,17cm,50cm,2570gm,37 Weeks
+51,Baby - 51,26/07/2025,F,32cm,32cm,16cm,17cm,48cm,2650gm,38 Weeks
+52,Baby - 52,25/07/2025,M,32cm,34cm,17cm,19cm,50cm,2770gm,38 Weeks
+53,Baby - 53,26/07/2025,F,32cm,32cm,15cm,16cm,48cm,2510gm,35 Weeks
+54,Baby - 54,16/07/2025,F,32cm,NA,20cm,22cm,48cm,2810gm,NA
+55,Baby - 55,16/07/2025,M,32cm,NA,20cm,22cm,43cm,2850gm,NA
+56,Baby - 56,17/07/2025,M,35cm,NA,20cm,22cm,46cm,2950gm,NA
+57,Baby - 57,16/07/2025,M,32cm,NA,17cm,22cm,48cm,2730gm,NA
+58,Baby - 58,16/07/2025,F,32cm,NA,18cm,22cm,46cm,2510gm,NA
+59,Baby - 59,14/07/2025,M,32cm,NA,17cm,21cm,45cm,3120gm,NA
+60,Baby - 60,18/07/2025,M,32cm,NA,20cm,22cm,43cm,2700gm,NA
+61,Baby - 61,7/7/2025,F,28cm,NA,18cm,20cm,41cm,1470gm,32 Weeks
+62,Baby - 62,15/06/2025,F,32cm,NA,20cm,23cm,50cm,3800gm,36 Weeks
+63,Baby - 63,12/7/2025,F,32 cm,NA,20cm,19cm,45cm,1600gm,36 Weeks
+64,Baby - 64,17/07/2025,F,33cm,NA,17cm,20cm,50cm,2560gm,NA
+65,Baby - 65,16/07/2025,F,32cm,NA,17cm,25cm,45cm,2780gm,NA
+66,Baby - 66,16/07/2025,M,33cm,NA,20cm,22cm,38cm,2690gm,NA
+67,Baby - 67,17/07/2025,M,35cm,NA,19cm,25cm,38cm,3050gm,NA
+68,Baby - 68,15/07/2025,M,34cm,NA,17cm,23cm,40cm,2670gm,NA
+69,Baby - 69,16/07/2025,F,33cm,NA,17cm,22cm,38cm,3150gm,NA
+70,Baby - 70,16/07/2025,F,34cm,NA,18cm,22cm,48cm,2510gm,NA
+71,Baby - 71,16/07/2025,M,33cm,NA,20cm,25cm,45cm,3090gm,NA
+72,Baby - 72,6/7/2025,M,30cm,NA,18cm,19cm,45cm,1830gm,32 Weeks
+73,Baby - 73,6/7/2025,M,29cm,NA,17cm,20cm,42cm,1460gm,32 Weeks
+74,Baby - 74,17/07/2025,M,35cm,NA,18cm,21cm,44cm,2890gm,NA
+75,Baby - 75,12/7/2025,F,34cm,NA,18cm,22cm,45cm,2710gm,NA
+76,Baby - 76,16/07/2025,F,34cm,NA,18cm,22cm,48cm,2790gm,NA
+77,Baby - 77,16/07/2025,F,34cm,NA,20cm,21cm,48cm,2730gm,NA
+78,Baby - 78,14/07/2025,M,34cm,NA,18cm,21cm,45cm,2770gm,NA
+79,Baby - 79,12/7/2025,M,34cm,NA,19cm,22cm,45cm,2890gm,NA
+80,Baby - 80,12/7/2025,F,35cm,NA,19cm,22cm,48cm,4130gm,NA
+81,Baby - 81,12/7/2025,M,34cm,NA,19cm,21cm,48cm,3160gm,NA
+82,Baby - 82,12/7/2025,M,34cm,NA,19cm,22cm,48cm,3260gm,NA
+83,Baby - 83,12/7/2055,M,34cm,NA,20cm,22cm,43cm,2620gm,NA

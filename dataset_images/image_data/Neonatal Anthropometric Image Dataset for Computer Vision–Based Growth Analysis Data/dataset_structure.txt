@@ -1,0 +1,133 @@
+
+DATASET STRUCTURE DOCUMENT
+Neonatal Anthropometric Image Dataset for Computer Vision–Based Growth Analysis
+
+------------------------------------------------------------
+
+1. Dataset Name
+Neonatal Anthropometric Image Dataset for Computer Vision–Based Growth Analysis
+
+------------------------------------------------------------
+
+2. One-Line Description
+A clinically acquired neonatal image dataset with anthropometric measurements designed for artificial intelligence–based growth analysis and medical research applications.
+
+------------------------------------------------------------
+
+3. Infrastructure / Data Collection Environment
+Data was collected under controlled clinical conditions using hospital infrastructure, standardized infant positioning, and consistent imaging protocols to ensure measurement accuracy, reproducibility, and scientific reliability.
+
+------------------------------------------------------------
+
+4. Data Collection Location
+Combined District Hospital, Manjhanpur, Kaushambi, Uttar Pradesh, India and Madhuraj Hospital Kanpur, Uttar Pradesh, India
+
+------------------------------------------------------------
+
+5. Demographic Distribution
+Total Neonates: 83
+
+Male Infants: 55
+Female Infants: 28
+
+------------------------------------------------------------
+
+6. Data Formats Included
+
+Image Data Formats:
+- JPG
+- JPEG
+- PNG
+
+Structured Data Format:
+- CSV file containing anthropometric and clinical parameters
+
+------------------------------------------------------------
+
+7. Dataset Folder Structure
+
+Root Directory
+│
+├── Baby-1/
+├── Baby-2/
+├── Baby-3/
+├── ...
+├── Baby-N/
+│
+└── neonatal_measurements.csv
+
+
+Folder Description:
+
+Baby-* folders:
+Each folder represents a unique neonate subject.
+
+Folder Naming Pattern:
+Baby-<ID>
+
+Inside Each Folder:
+- Contains all images of that specific neonate
+- Image filenames have no fixed naming convention
+- Image resolution, orientation, and size may vary
+
+------------------------------------------------------------
+
+8. CSV File Description
+
+File Name:
+neonatal_measurements.csv
+
+Columns Included:
+
+1. Name
+2. DOB
+3. Head_Circumference
+4. Arm_Length
+5. Leg_Length
+6. Chest_Girth
+7. Total_Body_Length
+8. Weight
+9. Gestation_Week
+
+Each row corresponds to one neonate and maps to its respective Baby folder.
+
+------------------------------------------------------------
+
+9. Research Applications
+This dataset is suitable for:
+
+- Computer Vision modeling
+- Deep Learning training
+- Neonatal anthropometric estimation
+- Growth prediction systems
+- Medical AI validation
+- Pediatric healthcare research
+- Automated clinical measurement systems
+
+------------------------------------------------------------
+
+10. Important Notes
+- Dataset has been anonymized before publication.
+- No sensitive personal identifiers are intentionally disclosed.
+- Structure is optimized for machine learning pipelines.
+- Clinical validation is required before real-world medical deployment.
+
+------------------------------------------------------------
+
+11. Authors
+Primary Author: Anurag Singh
+Co-Author: Dr. Rashi Agarwal
+
+------------------------------------------------------------
+
+12. Copyright & Usage Rights
+© 2026 Anurag Singh & Dr. Rashi Agarwal
+
+This dataset is released strictly for research, academic, and educational purposes.
+Commercial, diagnostic, or clinical use requires explicit written permission from the authors.
+Proper citation and attribution are mandatory for any use.
+
+------------------------------------------------------------
+
+13. Version
+Version 1.0 — Final Structured Documentation (Author Placement Revised)

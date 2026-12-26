@@ -1,0 +1,28 @@
+# Python environment
+venv/
+.venv/
+**/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and secrets
+*.log
+.env
+.streamlit/secrets.toml
+
+# Editor settings
+.vscode/
+.idea/
+
+# Large datasets
+**/image_data.zip
+
+# Temporary files
+*.tmp
+
+**/venv/
+**/.venv/
+**/image_data.zip
