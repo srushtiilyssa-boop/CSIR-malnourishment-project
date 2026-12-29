@@ -1,0 +1,70 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+.venv_cuda/
+.venv*/
+venv/
+env/
+ENV/
+
+# Environment / secrets
+.env
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# ML checkpoints / model weights
+# =========================
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# =========================
+# Experiment outputs (track only PNG plots)
+# =========================
+results/*
+!results/*.png
+runs/
+wandb/
+mlruns/
+
+# =========================
+# Large/raw datasets
+# =========================
+aran dataset/
+
+# All data directories (raw, mappings, processed, splits)
+/data/
+
+# Large dataset formats
+*.h5
+*.hdf5
+*.parquet
+*.pkl
+*.joblib
